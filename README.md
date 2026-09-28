@@ -1,12 +1,55 @@
-🌟 Featured Project: GemBooth (AI Photo Booth)
+# GemBooth — AI Photo Booth
 
-GemBooth is an interactive AI-driven photo booth. Capture your best side and let Gemini transform your photos into artistic creations.
+GemBooth is an interactive AI-powered photo booth that uses your webcam and Google's Gemini image generation capabilities to transform captured photos into creative visual experiences.
 
-🔗 Quick Links
+The application combines a real-time camera experience with AI-powered image effects, allowing users to capture a photo and experiment with different artistic transformations directly in the browser.
 
-View in AI Studio: Open App
+---
 
-Local Code: App.jsx
+## ✨ Features
+
+- 📸 **Webcam Photo Capture**
+  - Accesses the user's camera directly from the browser.
+  - Captures images for AI-powered transformation.
+
+- 🤖 **Gemini AI Image Effects**
+  - Uses Google's Gemini API for AI-powered image generation and transformation.
+  - Turns ordinary camera captures into creative visual outputs.
+
+- 🎨 **AI-Powered Creative Effects**
+  - Experiment with different native image-model effects.
+  - Designed as an interactive photo-booth experience rather than a conventional image editor.
+
+- ⚡ **Fast React Interface**
+  - Built with React and Vite for a responsive browser experience.
+  - Modern component-based architecture.
+
+- 🖥️ **Browser-Based Experience**
+  - No desktop installation required.
+  - Runs directly through a local Vite development server.
+
+---
+
+## 🧠 How It Works
+
+```text
+          User
+           │
+           ▼
+     Webcam Access
+           │
+           ▼
+      Capture Photo
+           │
+           ▼
+     Gemini AI API
+           │
+           ▼
+   AI Image Transformation
+           │
+           ▼
+     Creative Output
+```
 
 💻 Run Locally
 
